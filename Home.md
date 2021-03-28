@@ -11,3 +11,15 @@ Renvoie un message si le bot est connecté, permet de s'informer de son statut a
 * `Mc!invite` :
 
 Renvoie un lien d'invitation permettant d'ajouter le bot dans un nouveau serveur
+* `Mc!info` :
+
+Renvoie un ensemble de statistiques sur le bot : nombre de serveurs rejoints et autres
+
+* `Mc!doclist` :
+
+Renvoie la liste des commandes dont la documentation est disponible
+
+* `Mc!doc` :
+
+Utilisation : `Mc!doc <Minecraft Command Name>`
+Renvoie la documentation de la commande minecraft `/<Minecraft Command Name>`
