@@ -34,3 +34,19 @@ Renvoie la documentation de la commande minecraft `/<Minecraft Command Name>`
 Utilisation : `Mc!exemple <Minecraft Command Name> [nombre d'exemples]`
 
 Renvoie des exemples sur la manière d'utiliser la commande `<Minecraft Command Name>`
+
+* `Mc!search` : 
+
+Utilisation : `Mc!search <tag1> [tag2] [tag3] [tag4] [tag5]`
+
+Permet de rechercher des commandes minecraft par tags
+
+* `Mc!taglist` : 
+
+Renvoie la liste des tags disponibles pour la commande `Mc!search`
+
+* `Mc!add` : 
+
+Utilisation : `Mc!add '<description>' '<tag1, tag2, tag3>' <commande>`
+
+Encore en développement, permettrait d'ajouter la commande désirée avec des tags et une description dans la base de données utilisée par la commande `Mc!search`
