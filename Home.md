@@ -2,6 +2,8 @@
 
 ## List des commandes disponibles
 
+### Quelques outils utiles :
+
 * `Mc!help` :
 
 Renvoie un message d'aide contenant toutes les commandes à connaître
@@ -18,6 +20,7 @@ Renvoie un lien d'invitation permettant d'ajouter le bot dans un nouveau serveur
 
 Renvoie un ensemble de statistiques sur le bot : nombre de serveurs rejoints et autres
 
+### Documentation sur une commande particulière
 
 * `Mc!doclist` :
 
@@ -34,6 +37,8 @@ Renvoie la documentation de la commande minecraft `/<Minecraft Command Name>`
 Utilisation : `Mc!exemple <Minecraft Command Name> [nombre d'exemples]`
 
 Renvoie des exemples sur la manière d'utiliser la commande `<Minecraft Command Name>`
+
+### Recherche de commandes dans une base de données
 
 * `Mc!search` : 
 
