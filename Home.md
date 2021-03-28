@@ -5,15 +5,19 @@
 * `Mc!help` :
 
 Renvoie un message d'aide contenant toutes les commandes à connaître
+
 * `Mc!status` :
 
 Renvoie un message si le bot est connecté, permet de s'informer de son statut actuel
+
 * `Mc!invite` :
 
 Renvoie un lien d'invitation permettant d'ajouter le bot dans un nouveau serveur
+
 * `Mc!info` :
 
 Renvoie un ensemble de statistiques sur le bot : nombre de serveurs rejoints et autres
+
 
 * `Mc!doclist` :
 
